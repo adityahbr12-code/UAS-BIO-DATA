@@ -44,3 +44,7 @@ venv/
 Thumbs.db
 .vercel
 .env*
+.venv/
+venv/
+__pycache__/
+*.pyc
