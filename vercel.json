@@ -2,14 +2,14 @@
   "version": 2,
   "builds": [
     {
-      "src": "WEBSITE_CV/wsgi.py",
+      "src": "website_cv/wsgi.py",
       "use": "@vercel/python"
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "WEBSITE_CV/wsgi.py"
+      "dest": "website_cv/wsgi.py"
     }
   ]
 }
