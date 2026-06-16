@@ -1,0 +1,387 @@
+/* Core Configurations & IT Dashboard Theme */
+:root {
+    --bg-main: #0d1117;
+    --bg-card: #161b22;
+    --border-color: #30363d;
+    --text-primary: #c9d1d9;
+    --text-secondary: #8b949e;
+    --accent: #58a6ff;
+    --accent-glow: rgba(88, 166, 255, 0.25);
+    --neon-green: #238636;
+    --neon-gold: #d29922;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.6;
+    padding: 25px;
+}
+
+/* Dashboard Grid System */
+.app-container {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 25px;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+/* Sidebar Wrapper */
+.sidebar {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 30px 20px;
+    height: fit-content;
+    position: sticky;
+    top: 25px;
+}
+
+.profile-section {
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+}
+
+.avatar-wrapper {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 15px;
+}
+
+.avatar-wrapper img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent);
+    box-shadow: 0 0 15px var(--accent-glow);
+}
+
+.status-pulse {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    width: 15px;
+    height: 15px;
+    background-color: #39d353;
+    border-radius: 50%;
+    border: 2px solid var(--bg-card);
+    box-shadow: 0 0 8px #39d353;
+}
+
+.role-tag {
+    font-family: 'Fira Code', monospace;
+    color: var(--accent);
+    font-size: 14px;
+    margin-top: 6px;
+    font-weight: bold;
+}
+
+.badge-group {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.badge {
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+.badge.hmi { background-color: var(--neon-green); }
+.badge.psht { background-color: var(--neon-gold); }
+
+.sidebar h3 {
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.contact-section, .skills-section {
+    margin-bottom: 25px;
+}
+
+.contact-section ul {
+    list-style: none;
+}
+
+.contact-section li {
+    margin-bottom: 12px;
+    font-size: 13.5px;
+    word-break: break-all;
+}
+
+.text-accent { color: var(--accent); margin-right: 8px; }
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tech-tags span {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-family: 'Fira Code', monospace;
+}
+
+/* Main Content Workspace */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+/* Geeky Terminal Section */
+.terminal-card {
+    padding: 0;
+    overflow: hidden;
+    border-color: #444c56;
+}
+
+.terminal-header {
+    background-color: #161b22;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+.dot.red { background-color: #ff5f56; }
+.dot.yellow { background-color: #ffbd2e; }
+.dot.green { background-color: #27c93f; }
+
+.terminal-title {
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-left: 10px;
+}
+
+.terminal-body {
+    background-color: #090d13;
+    padding: 20px;
+    font-family: 'Fira Code', monospace;
+    font-size: 13.5px;
+}
+
+.prompt { color: #58a6ff; }
+.bio-text { color: #f0f6fc; margin-top: 10px; text-align: justify; line-height: 1.7; }
+
+/* Grid Dashboard Inner Content */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Timeline Layout for Education */
+.timeline {
+    list-style: none;
+    position: relative;
+    padding-left: 20px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 2px;
+    height: 90%;
+    background-color: var(--border-color);
+}
+
+.timeline li {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.timeline li::before {
+    content: '';
+    position: absolute;
+    left: -24px;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    background-color: var(--accent);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--accent);
+}
+
+.time {
+    font-size: 11px;
+    color: var(--accent);
+    font-family: 'Fira Code', monospace;
+    display: block;
+    font-weight: bold;
+}
+
+/* Organization Items Layout */
+.org-item {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed rgba(48, 54, 61, 0.5);
+}
+.org-item:last-child { border-bottom: none; margin-bottom: 0; }
+
+.org-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.badge-pos {
+    background-color: rgba(88, 166, 255, 0.1);
+    color: var(--accent);
+    border: 1px solid rgba(88, 166, 255, 0.4);
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: 'Fira Code', monospace;
+}
+
+.org-item p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-align: justify;
+}
+
+/* Conference Panel Style */
+.conference-box {
+    background: linear-gradient(135deg, #1f242c, #161b22);
+    border: 1px dashed var(--accent);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+.conf-tag {
+    font-family: 'Fira Code', monospace;
+    background-color: var(--neon-gold);
+    color: #000;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.conference-box h3 {
+    margin: 12px 0 8px 0;
+    font-size: 15.5px;
+    color: #fff;
+}
+
+.conference-box p {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+/* Medal Colors */
+.text-gold { color: #ffd700; }
+.text-silver { color: #c0c0c0; }
+.text-bronze { color: #cd7f32; }
+
+/* Achievement Section */
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.ach-card {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+}
+
+.ach-card.gold-border {
+    border-color: rgba(88, 166, 255, 0.6);
+    box-shadow: 0 0 10px rgba(88, 166, 255, 0.15);
+}
+
+.ach-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+}
+
+.ach-card i { font-size: 26px; margin-bottom: 6px; }
+.ach-date { display: block; font-size: 11px; font-family: 'Fira Code', monospace; color: var(--accent); margin-bottom: 4px;}
+.ach-card h4 { font-size: 13.5px; margin-bottom: 6px; color: #fff;}
+.ach-card p { font-size: 11.5px; color: var(--text-secondary); line-height: 1.4; }
+
+/* Seminar Items styling */
+.seminar-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background-color: var(--bg-main);
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+.seminar-item i { margin-top: 4px; font-size: 16px; }
+.seminar-item p { font-size: 13px; color: var(--text-secondary); margin-top: 2px; }
+
+/* Responsive Phone Breakpoint */
+@media (max-width: 992px) {
+    .app-container { grid-template-columns: 1fr; }
+    .sidebar { position: static; width: 100%; }
+    .content-grid { grid-template-columns: 1fr; }
+    .full-width { grid-column: span 1; }
+    .achievement-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 576px) {
+    .achievement-grid { grid-template-columns: 1fr; }
+}
