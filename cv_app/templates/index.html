@@ -1,0 +1,181 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pramudita Al Hibrizi | Data Scientist & Leader CV</title>
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- SIDEBAR INFO -->
+        <aside class="sidebar">
+            <div class="profile-section">
+                <div class="avatar-wrapper">
+                    <img src="{% static 'foto-formal.jpeg' %}" alt="Pramudita Al Hibrizi" onerror="this.src='https://api.dicebear.com/7.x/bottts/svg?seed=Pramudita'">
+                    <div class="status-pulse"></div>
+                </div>
+                <h2>Pramudita Al Hibrizi</h2>
+                <p class="role-tag">&lt; Data Scientist /&gt;</p>
+                <div class="badge-group">
+                    <span class="badge hmi"><i class="fa-solid fa-star"></i> HMI Ketum</span>
+                    <span class="badge psht"><i class="fa-solid fa-bolt"></i> PSHT Coach</span>
+                </div>
+            </div>
+
+            <div class="contact-section">
+                <h3>// KONTAK</h3>
+                <ul>
+                    <li><i class="fa-solid fa-phone text-accent"></i> 085702094453</li>
+                    <li><i class="fa-solid fa-envelope text-accent"></i> adityahbr12@gmail.com</li>
+                    <li><i class="fa-solid fa-location-dot text-accent"></i> Jepara, Jawa Tengah</li>
+                </ul>
+            </div>
+
+            <div class="skills-section">
+                <h3>// CORE STACK</h3>
+                <div class="tech-tags">
+                    <span>Python</span><span>R Project</span><span>SQL</span><span>Tableau</span><span>Power BI</span><span>Matplotlib</span><span>ARIMA Model</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT CONTAINER -->
+        <main class="main-content">
+            <!-- TERMINAL BIO -->
+            <section class="card terminal-card">
+                <div class="terminal-header">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="terminal-title">pramudita@aditt:~</span>
+                </div>
+                <div class="terminal-body">
+                    <p class="terminal-line"><span class="prompt">guest@web:~$</span> cat profile.md</p>
+                    <p class="bio-text">
+                        Saya, Pramudita Al Hibrizi, adalah mahasiswa Jurusan Sains Data di Universitas Islam Negeri (UIN) Salatiga yang memiliki ketertarikan kuat pada analisis data, pemodelan statistik, dan penerapan teknologi untuk menyelesaikan permasalahan sosial maupun ekonomi. Memiliki pengalaman akademis dalam mempublikasikan riset komputasi finansial serta rekam jejak kepemimpinan yang solid di organisasi kemahasiswaan. Sebagai pribadi yang disiplin, komunikatif, dan adaptif, saya mampu memimpin tim, mengoordinasikan advokasi, serta mendedikasikan diri dalam pengembangan masyarakat dan olahraga bela diri.
+                    </p>
+                </div>
+            </section>
+
+            <!-- GRID BERAKSI -->
+            <div class="content-grid">
+                <!-- PENDIDIKAN -->
+                <section class="card">
+                    <h2><i class="fa-solid fa-graduation-cap text-accent"></i> Pendidikan</h2>
+                    <ul class="timeline">
+                        <li>
+                            <span class="time">2024 - Sekarang</span>
+                            <strong>UIN Salatiga</strong>
+                            <p>Jurusan Sains Data</p>
+                        </li>
+                        <li>
+                            <span class="time">2021 - 2024</span>
+                            <strong>MA Raudlatul Ulum</strong>
+                        </li>
+                        <li>
+                            <span class="time">2018 - 2021</span>
+                            <strong>MTs Raudlatul Ulum</strong>
+                        </li>
+                        <li>
+                            <span class="time">2013 - 2018</span>
+                            <strong>SDIT Al Anwar</strong>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- ORGANISASI & KEPEMIMPINAN -->
+                <section class="card">
+                    <h2><i class="fa-solid fa-sitemap text-accent"></i> Pengalaman Organisasi</h2>
+                    <div class="org-item">
+                        <div class="org-header">
+                            <strong>HMI Komisariat Ganesha</strong>
+                            <span class="badge-pos">Ketua Umum</span>
+                        </div>
+                        <p>Memimpin dan bertanggung jawab penuh atas arah kebijakan strategis, kaderisasi, serta roda organisasi di tingkat komisariat. Aktif dalam forum diskusi intelektual dan sosial (2024 - Sekarang).</p>
+                    </div>
+                    <div class="org-item">
+                        <div class="org-header">
+                            <strong>HMI Komisariat Ganesha</strong>
+                            <span class="badge-pos">Koor Advokasi</span>
+                        </div>
+                        <p>Mengoordinasikan gerakan advokasi, mengawal isu isu kemahasiswaan dan sosial, serta menjadi jembatan komunikasi strategis antara mahasiswa dan pihak terkait.</p>
+                    </div>
+                    <div class="org-item">
+                        <div class="org-header">
+                            <strong>UKM Beladiri PSHT UIN Salatiga</strong>
+                            <span class="badge-pos">Pelatih Tetap</span>
+                        </div>
+                        <p>Bertanggung jawab menyusun program latihan fisik, teknik pencak silat, serta mental spiritual bagi para atlet dan anggota PSHT di lingkungan kampus (2024 - Sekarang).</p>
+                    </div>
+                    <div class="org-item">
+                        <div class="org-header">
+                            <strong>HMPS Sains Data UIN Salatiga</strong>
+                            <span class="badge-pos">Anggota Aktif</span>
+                        </div>
+                        <p>Terlibat dalam pengelolaan kegiatan akademik, kemahasiswaan, serta berperan aktif dalam penyelenggaraan seminar dan workshop keilmuan (2024 - Sekarang).</p>
+                    </div>
+                </section>
+
+                <!-- RISET / CONFERENCE -->
+                <section class="card full-width">
+                    <h2><i class="fa-solid fa-microchip text-accent"></i> Pengalaman Presentasi & Riset</h2>
+                    <div class="conference-box">
+                        <span class="conf-tag">AICIEB 2025</span>
+                        <h3>"Forecasting PayLater Usage in Central Java as a Digital Financial Innovation Using the ARIMA Model"</h3>
+                        <p><strong>Fokus:</strong> Melakukan pemodelan prediktif untuk memproyeksikan tren penggunaan inovasi finansial digital di Jawa Tengah menggunakan metode statistik ARIMA (The 6th Annual International Conference on Islamic Economics and Business).</p>
+                    </div>
+                </section>
+
+                <!-- PRESTASI -->
+                <section class="card full-width">
+                    <h2><i class="fa-solid fa-trophy text-accent"></i> Prestasi & Penghargaan (Chronological)</h2>
+                    <div class="achievement-grid">
+                        <div class="ach-card gold-border">
+                            <i class="fa-solid fa-medal text-silver"></i>
+                            <span class="ach-date">Mei 2026</span>
+                            <h4>Juara II Tanding</h4>
+                            <p>Kelas G Dewasa – Kejuaraan Pencak Silat Nasional Ganesha Muda UTP Competition 1, UTP Surakarta</p>
+                        </div>
+                        <div class="ach-card">
+                            <i class="fa-solid fa-medal text-silver"></i>
+                            <span class="ach-date">Oktober 2025</span>
+                            <h4>Juara II Tanding</h4>
+                            <p>Kelas F Putra Dewasa – Kejuaraan Surakarta Open Competition 1, Pemkot & KONI Surakarta</p>
+                        </div>
+                        <div class="ach-card">
+                            <i class="fa-solid fa-medal text-gold"></i>
+                            <span class="ach-date">Mei 2025</span>
+                            <h4>Juara I Dewasa</h4>
+                            <p>F Putra – Kejuaraan Pencak Silat SH CUP V, PSHT Cabang Salatiga</p>
+                        </div>
+                        <div class="ach-card">
+                            <i class="fa-solid fa-medal text-bronze"></i>
+                            <span class="ach-date">Desember 2024</span>
+                            <h4>Juara III Tanding</h4>
+                            <p>Kelas F Putra Dewasa – Open Tournament Ganesha CUP III Piala Kapolres Kota Salatiga (Jateng)</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SEMINAR -->
+                <section class="card full-width">
+                    <h2><i class="fa-solid fa-certificate text-accent"></i> Seminar & Sertifikasi</h2>
+                    <div class="seminar-item">
+                        <i class="fa-regular fa-circle-check text-accent"></i>
+                        <div>
+                            <strong>Peserta – Seminar Nasional "From Santri to Moslem Billionaire" (Virtual)</strong>
+                            <p>Diselenggarakan oleh Yayasan Pesantren Al Azhariyyah Salatiga (Agustus 2025).</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
