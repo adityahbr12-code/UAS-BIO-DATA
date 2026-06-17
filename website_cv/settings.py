@@ -115,5 +115,7 @@ STATICFILES_DIRS = [
 ]
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 
-# Tambahkan ini agar WhiteNoise mengompres file statis Anda
-STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+# settings.py
+
+# Ganti baris STATICFILES_STORAGE yang lama dengan yang ini:
+STATICFILES_STORAGE = 'whitenoise.storage.CompressedStaticFilesStorage'
