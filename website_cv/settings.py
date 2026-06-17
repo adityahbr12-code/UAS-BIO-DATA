@@ -112,6 +112,7 @@ USE_TZ = True
 STATIC_URL = '/static/'
 STATICFILES_DIRS = [
     BASE_DIR / 'cv' / 'static',
+    BASE_DIR / 'cv_app' / 'static',
 ]
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 
