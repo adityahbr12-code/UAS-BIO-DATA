@@ -8,12 +8,12 @@
   ],
   "routes": [
     {
-      "src": "/(.*)",
-      "dest": "website_cv/wsgi.py"
+      "src": "/static/(.*)",
+      "dest": "/staticfiles/$1"
     },
     {
-      "src": "/static/(.*)",
-      "dest": "website_cv/static/$1"
+      "src": "/(.*)",
+      "dest": "website_cv/wsgi.py"
     }
   ]
 }
